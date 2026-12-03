@@ -204,6 +204,20 @@ The API uses an in-memory slice. Tasks are temporary and are cleared when the ap
 - In-memory data management
 - API testing with Postman
 
+## Screenshots 
+
+<img width="1600" height="847" alt="image" src="https://github.com/user-attachments/assets/8da5b7c9-0d98-465b-af9a-6c609db62734" />
+
+<img width="1600" height="847" alt="image" src="https://github.com/user-attachments/assets/22e6d3ae-81ad-4054-af77-ec0b5067ae6c" />
+
+<img width="1600" height="852" alt="WhatsApp Image 2026-12-03 at 2 02 55 PM" src="https://github.com/user-attachments/assets/5b3f76d2-b395-4b39-ab38-a60b8d1df602" />
+
+<img width="1600" height="852" alt="WhatsApp Image 2026-12-03 at 2 06 04 PM" src="https://github.com/user-attachments/assets/bce8a204-5755-4c14-a082-33cfc5f739ac" />
+
+<img width="1600" height="847" alt="WhatsApp Image 2026-12-03 at 2 07 10 PM" src="https://github.com/user-attachments/assets/d7d0afc7-4b77-4d04-95aa-085fa2cfb400" />
+
+
+
 ## Author
 
 **Joice George**
